@@ -100,6 +100,15 @@
   .doc-pager__label { font-size: 0.75em; color: #6f777d; text-transform: uppercase; letter-spacing: 0.04em; }
   .doc-pager__title { font-weight: bold; font-size: 0.95em; }
   @media (max-width: 599px) { .doc-pager { grid-template-columns: 1fr; } a.doc-pager__link--next { grid-column: 1; } }
+  /* Games and Projects, Writing Portfolio: 3 bigger tiles per row (the theme shows 4); 2 on tablets, 1 on phones */
+  .entries-grid { display: grid; grid-template-columns: 1fr; column-gap: 1.5em; }
+  @media (min-width: 37.5em) { .entries-grid { grid-template-columns: repeat(2, 1fr); } }
+  @media (min-width: 48em) { .entries-grid { grid-template-columns: repeat(3, 1fr); } }
+  .entries-grid .grid__item { float: none; clear: none !important; width: auto; margin-inline: 0 !important; }
+  .entries-grid .grid__item .archive__item-teaser { max-height: none; aspect-ratio: 16 / 9; }
+  .entries-grid .grid__item .archive__item-teaser img { height: 100%; object-fit: cover; }
+  .entries-grid .grid__item .archive__item-title { font-size: 1.1em; }
+  @media (min-width: 48em) { .entries-grid .grid__item .archive__item-excerpt { font-size: 0.8em; } }
 </style>
 <script>
   (function () {

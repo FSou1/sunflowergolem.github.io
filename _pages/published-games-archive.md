@@ -2,12 +2,14 @@
 title: "Games and Projects"
 layout: collection-cta
 cta_headline: "Want a story like these for your game?"
-permalink: /published-games/
+permalink: /games-and-projects/
+redirect_from:
+  - "/published-games/"
 collection: published-games
 entries_layout: grid
 classes: wide
 sort_by: order
-description: "Games and projects by narrative designer and game writer Taisiia Smirnova: THE LIFT (tinyBuild), Ablight, Time of the Sword, Design Masters (Playgendary), Sunset Secrets (Dou Dou Games) and personal projects."
+description: "Games and projects by narrative designer and game writer Taisiia Smirnova: THE LIFT (tinyBuild), Ablight, Project Rebearth (Program Sam), Space Aces (Ace Game Industries), Time of the Sword, Design Masters (Playgendary), Sunset Secrets (Dou Dou Games) and personal projects."
 last_modified_at: 2026-11-17
 ---
 

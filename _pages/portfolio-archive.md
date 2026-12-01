@@ -11,4 +11,4 @@ sort_by: order
 last_modified_at: 2026-11-17
 ---
 
-These are my game writing samples: branching quests and missions, dialogue and barks, cinematic scripts, character backstories, story outlines, lore and flavor text. Each page explains what the sample shows, includes an excerpt and links to the full PDF. For shipped work, see my [games and projects](/published-games/).
+These are my game writing samples: branching quests and missions, dialogue and barks, cinematic scripts, character backstories, story outlines, lore and flavor text. Each page explains what the sample shows, includes an excerpt and links to the full PDF. For shipped work, see my [games and projects](/games-and-projects/).

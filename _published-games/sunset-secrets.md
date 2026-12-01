@@ -1,11 +1,13 @@
 ---
 title: "Sunset Secrets"
+redirect_from:
+  - "/published-games/sunset-secrets/"
 excerpt: "A mobile match-3 game for a female audience in detective, comedy and romance genre"
 description: "Sunset Secrets is a mobile detective match-3 game by Dou Dou Games. Taisiia Smirnova was its solo screenwriter and narrative designer: story, 10+ characters, dialogue and trailer script."
 official_url: "https://play.google.com/store/apps/details?id=com.PuzzlePoint.SunsetSecrets"
 date: 2023-03-09
 last_modified_at: 2026-11-17
-order: 4
+order: 6
 header:
   overlay_image: /assets/images/projects/sunset-secrets.jpg
   teaser: /assets/images/projects/sunset-secrets-image-1.jpg

@@ -1,11 +1,13 @@
 ---
 title: "Design Masters"
+redirect_from:
+  - "/published-games/design-masters/"
 excerpt: "A mobile match-3 game for a female audience with more than 5,000,000 downloads and 28K reviews, 4.2⭐. Slice of life, comedy and romance genre"
 description: "Design Masters is a mobile match-3 and home design game by Playgendary with over 5 million downloads. Taisiia Smirnova wrote characters, scenes, dialogue and ad scripts for it."
 official_url: "https://play.google.com/store/apps/details?id=com.playgendary.homes"
 date: 2023-03-09
 last_modified_at: 2026-11-17
-order: 5
+order: 7
 header:
   overlay_image: /assets/images/projects/design-masters-1.jpg
   teaser: /assets/images/projects/design-masters-1.jpg

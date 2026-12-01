@@ -85,7 +85,7 @@ author:
   name: "Taisiia Smirnova"
   avatar: "/assets/images/avatar.webp"
   bio: |
-    Narrative designer and game writer. Credits with [tinyBuild](https://www.tinybuild.com/), Playgendary and Cynaps Arts.
+    Narrative designer and game writer. Credits with [tinyBuild](https://www.tinybuild.com/), Playgendary, Cynaps Arts and many others.
 
     Open to full-time and freelance work.
   location: "Houston, TX · Remote"
@@ -127,7 +127,7 @@ collections:
     permalink: /:collection/:path/
   published-games:
     output: true
-    permalink: /:collection/:path/
+    permalink: /games-and-projects/:path/
 
 defaults:
   # _posts

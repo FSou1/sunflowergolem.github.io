@@ -68,10 +68,10 @@ I'm looking for a full-time Narrative Designer or Game Writer role, on-site or h
 
 What I bring:
 
-- **Narrative design on shipped games.** On [THE LIFT](/published-games/the-lift/) (tinyBuild) I designed the plot structure, character arcs, lore and quests and implemented them in Unity.
-- **Owning a game's whole story.** I spent almost four years as the sole writer and narrative designer on [Time of the Sword](/published-games/time-of-the-sword/), covering plot, characters, world and lore.
-- **Dialogue at scale.** I wrote all the dialogue for two campaigns of the RTS [Ablight](/published-games/ablight/).
-- **Range across genres and platforms:** immersive sim, RTS, action adventure, mobile casual ([Design Masters](/published-games/design-masters/)) and detective visual novel ([Sunset Secrets](/published-games/sunset-secrets/)).
+- **Narrative design on shipped games.** On [THE LIFT](/games-and-projects/the-lift/) (tinyBuild) I designed the plot structure, character arcs, lore and quests and implemented them in Unity.
+- **Owning a game's whole story.** I spent almost four years as the sole writer and narrative designer on [Time of the Sword](/games-and-projects/time-of-the-sword/), covering plot, characters, world and lore.
+- **Dialogue at scale.** I wrote all the dialogue for two campaigns of the RTS [Ablight](/games-and-projects/ablight/).
+- **Range across genres and platforms:** immersive sim, RTS, action adventure, mobile casual ([Design Masters](/games-and-projects/design-masters/)) and detective visual novel ([Sunset Secrets](/games-and-projects/sunset-secrets/)).
 - **Working inside a production pipeline:** implementation in Unity, Unreal, articy:draft and Twine, text prepared for localization, and documentation for the team.
 
 {% include review-quote.html id="longterm" %}
@@ -103,4 +103,4 @@ Unity · Unreal · articy:draft · Twine · Defold · Jira · Confluence · Noti
   <a href="/assets/Taisiia-Smirnova-Game-Writer-Narrative-Designer-CV.pdf" class="pill"><i class="fas fa-file-arrow-down" aria-hidden="true"></i> Download CV</a>
 </p>
 
-Want to see how I write first? Browse the [writing samples](/writing-portfolio/) and [games](/published-games/).
+Want to see how I write first? Browse the [writing samples](/writing-portfolio/) and [games](/games-and-projects/).

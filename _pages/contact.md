@@ -32,4 +32,4 @@ The best way to reach me depends on what you need.
   </div>
 </div>
 
-Want to see my work first? Browse the [writing samples](/writing-portfolio/) and [games](/published-games/), or read more about [how I work with studios and indies](/services/).
+Want to see my work first? Browse the [writing samples](/writing-portfolio/) and [games](/games-and-projects/), or read more about [how I work with studios and indies](/services/).
