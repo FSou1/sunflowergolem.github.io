@@ -6,7 +6,7 @@ title: "Hire a Game Writer and Narrative Designer"
 service: true
 last_modified_at: 2026-11-17
 classes: wide
-description: "Work with Taisiia Smirnova, narrative designer and game writer (tinyBuild, Playgendary, Dou Dou Games): freelance writing for indie games on Fiverr, or full-time and long-term roles for studios."
+description: "Work with Taisiia Smirnova, narrative designer and game writer (tinyBuild, Playgendary, Cynaps Arts): freelance writing for indie games on Fiverr, or full-time and long-term roles for studios."
 ---
 
 {% assign f = site.data.fiverr %}
@@ -27,7 +27,7 @@ There are two ways to work with me, depending on what you need.
   <div class="package">
     <p class="package__scope">Studios, hiring managers and HR</p>
     <h2 class="package__name">A narrative designer on your team</h2>
-    <p>Full-time (on-site or hybrid in Houston, TX, or remote) or a long-term contract. 7+ years on PC, console and mobile games, with credits at tinyBuild, Playgendary and Dou Dou Games.</p>
+    <p>Full-time (on-site or hybrid in Houston, TX, or remote) or a long-term contract. 7+ years on PC, console and mobile games, with credits at tinyBuild, Playgendary and Cynaps Arts.</p>
     <div class="package__cta">
       <a href="/assets/Taisiia-Smirnova-Game-Writer-Narrative-Designer-CV.pdf" class="pill pill--dark"><i class="fas fa-file-arrow-down" aria-hidden="true"></i> Download CV</a>
       <a href="#studios" class="pill"><i class="fas fa-arrow-down" aria-hidden="true"></i> What I bring</a>
@@ -71,7 +71,7 @@ What I bring:
 - **Narrative design on shipped games.** On [THE LIFT](/games-and-projects/the-lift/) (tinyBuild) I designed the plot structure, character arcs, lore and quests and implemented them in Unity.
 - **Owning a game's whole story.** I spent almost four years as the sole writer and narrative designer on [Time of the Sword](/games-and-projects/time-of-the-sword/), covering plot, characters, world and lore.
 - **Dialogue at scale.** I wrote all the dialogue for two campaigns of the RTS [Ablight](/games-and-projects/ablight/).
-- **Range across genres and platforms:** immersive sim, RTS, action adventure, mobile casual ([Design Masters](/games-and-projects/design-masters/)) and detective visual novel ([Sunset Secrets](/games-and-projects/sunset-secrets/)).
+- **Range across genres and platforms:** immersive sim, RTS, action adventure, mobile casual ([Design Masters](/games-and-projects/design-masters/)) and detective match-3 ([Sunset Secrets](/games-and-projects/sunset-secrets/)).
 - **Working inside a production pipeline:** implementation in Unity, Unreal, articy:draft and Twine, text prepared for localization, and documentation for the team.
 
 {% include review-quote.html id="longterm" %}

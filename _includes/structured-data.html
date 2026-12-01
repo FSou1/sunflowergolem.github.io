@@ -55,12 +55,14 @@
 {%- elsif page.collection == "writing-portfolio" or page.collection == "published-games" -%}
 {%- if page.collection == "published-games" -%}
   {%- assign sd_parent = "Games and Projects" -%}
+  {%- assign sd_parent_path = "/games-and-projects/" -%}
   {%- assign sd_type = page.schema_type | default: "VideoGame" -%}
 {%- else -%}
   {%- assign sd_parent = "Writing Portfolio" -%}
+  {%- assign sd_parent_path = "/writing-portfolio/" -%}
   {%- assign sd_type = "CreativeWork" -%}
 {%- endif -%}
-{%- assign sd_parent_url = "/" | append: page.collection | append: "/" | absolute_url -%}
+{%- assign sd_parent_url = sd_parent_path | absolute_url -%}
 {%- assign sd_work_id = sd_url | append: "#work" -%}
 {%- assign sd_image = page.header.teaser | default: page.header.overlay_image -%}
 {%- assign sd_publisher = page.sidebar | where: "title", "Publisher" | first -%}
