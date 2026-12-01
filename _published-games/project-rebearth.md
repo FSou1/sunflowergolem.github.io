@@ -12,7 +12,7 @@ header:
   teaser: /assets/images/projects/project-rebearth-cover.png
 sidebar:
   - title: "Role"
-    text: "Game Writer"
+    text: "Game writer"
   - title: "Developer and publisher"
     text: "Program Sam"
   - title: "Story genre"
@@ -38,3 +38,5 @@ As Game Writer on this project, I:
 - Wrote artifact and event descriptions in the style of a post-apocalyptic expedition journal.
 - Described hard topics, like the aftermath of a massive war, in a lighthearted way with humor.
 - Helped players piece together the true history of the world, one artifact at a time.
+
+_Images are taken from the game's public Steam page. All copyrights belong to their respective owners._

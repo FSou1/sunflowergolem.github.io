@@ -14,7 +14,7 @@ header:
   teaser: /assets/images/projects/the-lift-header.jpg
 sidebar:
   - title: "Role"
-    text: "Narrative Designer (contract)"
+    text: "Narrative designer (contract)"
   - title: "Publisher"
     text: "tinyBuild"
   - title: "Developer"

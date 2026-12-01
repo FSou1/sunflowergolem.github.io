@@ -1,5 +1,5 @@
 ---
-cta_headline: "Need a story for your game?"
+cta_headline: "Need barks for your game’s characters?"
 title: "Game Barks Sample: Zombie Zest"
 excerpt: "Barks for characters in a zombie horror survival comedy game"
 description: "Game barks sample by Taisiia Smirnova: combat and mission barks for three distinct characters in a co-op zombie survival comedy. Examples and full PDF."

@@ -13,6 +13,8 @@ header:
 sidebar:
   - title: "Role"
     text: "Solo screenwriter and narrative designer"
+  - title: "Developer"
+    text: "Dou Dou Games"
   - title: "Story genre"
     text: "Detective, comedy, romance"
   - title: "Core mechanic"
@@ -27,7 +29,7 @@ Sunset Secrets is a mobile story-based match-3 game in the detective genre in a 
 
 ![Sunset Secrets key art: the game's cast of eight characters and a parrot in a sunny tropical town, with the game logo](/assets/images/projects/sunset-secrets-image-1.jpg)
 
-_All images are used for learning purposes from open sources, all copyrights for the images belong to their respective authors._
+_Images are from the game's public promotional materials. All copyrights belong to their respective owners._
 
 ## Gameplay
 

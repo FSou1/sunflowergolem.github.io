@@ -52,3 +52,5 @@ For this project I:
 - Designed locations, weapons, enemies and other elements in the game from a narrative perspective to create a more believable game world, contributing to the game’s overall atmosphere.
 - Collaborated with the game design and art team to ensure that all narrative elements are seamlessly integrated, creating a nuanced and detailed game world to give my players a more fulfilling and satisfying gameplay experience.
 - Crafted scripts for game trailers to set the tone, build anticipation, showcase game features, and provide backstory and context.
+
+_Images are from the game's public promotional materials. All copyrights belong to their respective owners._

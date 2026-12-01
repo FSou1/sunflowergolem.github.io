@@ -2,7 +2,7 @@
 title: "Ablight"
 redirect_from:
   - "/published-games/ablight/"
-excerpt: "A classic real-time strategy game where diesel, cyberpunk and medieval aesthetics meet. I wrote all the dialogue for 2 campaigns"
+excerpt: "A classic real-time strategy game where diesel, cyberpunk and medieval aesthetics meet. I wrote all the dialogue for two campaigns"
 description: "Ablight, a real-time strategy game by Cynaps Arts. Taisiia Smirnova wrote all the dialogue for two campaigns and a dozen characters with distinct voices."
 official_url: "https://store.steampowered.com/app/1670160/"
 date: 2026-11-15
@@ -14,7 +14,7 @@ header:
   teaser: /assets/images/projects/ablight-header.jpg
 sidebar:
   - title: "Role"
-    text: "Game Writer (freelance)"
+    text: "Game writer (freelance)"
   - title: "Developer"
     text: "Cynaps Arts"
   - title: "Dates"
@@ -33,7 +33,7 @@ sidebar:
 
 As Game Writer on this project, I:
 
-- Wrote all the dialogue for 2 campaigns.
+- Wrote all the dialogue for two campaigns.
 - Created a dozen characters with unique personalities and voices.
 - Collaborated on developing missions and lore.
 

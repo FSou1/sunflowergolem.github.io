@@ -45,3 +45,5 @@ Here is the gameplay video where you can see some of my characters and dialogues
 - Wrote advertising scripts, supporting the game to gain more exposure and attract a larger audience.
 
 ![Design Masters promotional screenshot: a red-haired character holding a design book next to room designs, with the caption "Enjoy the story"](/assets/images/projects/design-masters-2.jpg){: loading="lazy"}
+
+_Images are from the game's public promotional materials. All copyrights belong to their respective owners._

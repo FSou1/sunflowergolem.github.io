@@ -12,7 +12,7 @@ header:
   teaser: /assets/images/projects/space-aces-header.jpg
 sidebar:
   - title: "Role"
-    text: "Game Writer and Narrative Designer"
+    text: "Game writer and narrative designer"
   - title: "Developer and publisher"
     text: "Ace Game Industries"
   - title: "Story genre"
@@ -40,3 +40,5 @@ As Game Writer and Narrative Designer, I built the story side of the game from t
 - Developed the cast of characters, including faction leaders and mission givers, each with a clear voice and personal goals.
 - Wrote item descriptions that add flavor and lore to ships, weapons and equipment.
 - Kept the story consistent across all three campaigns, so players who try different factions see the same world from new angles.
+
+_Images are taken from the game's public Steam page. All copyrights belong to their respective owners._
