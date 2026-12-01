@@ -1,7 +1,7 @@
 ---
 cta_headline: "Need quests and branching missions for your game?"
 title: "Branching Quest Design Sample: The Curse of Thorns"
-excerpt: "A Diablo 4 style branching side mission sequence that emphasizes combat and exploration gameplay within dark fantasy setting"
+excerpt: "A Diablo IV-style branching side mission sequence that emphasizes combat and exploration gameplay within a dark fantasy setting"
 description: "Branching quest sample by Taisiia Smirnova: a Diablo IV-style dark fantasy side mission with choices, moral dilemmas and a mission map. Excerpt and PDF."
 date: 2023-12-24
 last_modified_at: 2026-11-17
@@ -11,7 +11,7 @@ header:
 order: 1
 ---
 
-[Diablo 4 style branching side mission sequence](https://drive.google.com/file/d/1NocLjJsZpqCCPLm0WeDFNzytpBaBDbFm/view?usp=sharing){:target="_blank"} shows how I craft a branching narrative for slasher or RPG-type games. My goal was to enrich the game world and create a lasting impact on players. This mission sequence emphasizes combat and exploration gameplay within a haunting and eerie atmosphere, and offers players multiple choices, moral dilemmas, and encounters, contributing to the dark fantasy setting.
+[Diablo IV-style branching side mission sequence](https://drive.google.com/file/d/1NocLjJsZpqCCPLm0WeDFNzytpBaBDbFm/view?usp=sharing){:target="_blank"} shows how I craft a branching narrative for slasher or RPG-type games. My goal was to enrich the game world and create a lasting impact on players. This mission sequence emphasizes combat and exploration gameplay within a haunting and eerie atmosphere, and offers players multiple choices, moral dilemmas, and encounters, contributing to the dark fantasy setting.
 
 ![Flowchart map of the branching side mission sequence The Curse of Thorns, showing each player choice and its outcome](/assets/images/portfolio/Diablo-4-mission-sequence-map.png){: loading="lazy"}
 

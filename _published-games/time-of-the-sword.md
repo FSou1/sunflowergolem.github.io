@@ -2,7 +2,7 @@
 title: "Time of the Sword"
 redirect_from:
   - "/published-games/time-of-the-sword/"
-excerpt: "A PC and console slasher / action adventure game in thriller genre"
+excerpt: "A PC and console slasher / action adventure game in the thriller genre"
 description: "Time of the Sword, an action adventure by Alpha Games based on Slavic folklore. Taisiia Smirnova was its sole writer and narrative designer, 2020–2024."
 official_url: "https://timeofthesword.com/about"
 date: 2023-03-05
@@ -34,7 +34,7 @@ For centuries, the battle between good and evil has raged on, with the world's f
 
 When the otherworldly Shadows threaten to invade and slaughter all life again, Finist the bogatyr is eager to stop them and avenge the betrayal and murder of his friend and leader Ivan by the sorcerer Koshchei.
 
-Yet, the line between good and evil blurs, a rift emerges not only amidst the realms, but among the bogatyrs. Finist has to confront his own beliefs and seek out the truth that could save the world from certain doom.
+Yet as the line between good and evil blurs, a rift emerges not only amidst the realms, but among the bogatyrs. Finist has to confront his own beliefs and seek out the truth that could save the world from certain doom.
 
 {% include video id="UybtxZq9Wpg" provider="youtube" %}
 
@@ -46,11 +46,11 @@ For this project I:
 - Built a rich and complex game universe, providing a sense of coherence, tying together various game elements in a cohesive way to make gameplay more exciting.
 - Developed a cast of complex and nuanced characters, each with their unique growth arcs and personalities that deeply connect with players, enriching the game’s storyline.
 - Delivered character development through dynamic boss fights and game mechanics, allowing players to experience compelling character arcs and key moments firsthand.
-- Produced high-quality in-game texts, including dialogues, to establish immersion, provide context and create player agency.
+- Produced high-quality in-game texts, including dialogue, to establish immersion, provide context and create player agency.
 - Established scripts for all in-game cinematics to advance the plot, convey important information, or provide an entertaining break from gameplay to enhance overall enjoyment.
 - Created immersive lore based on Slavic folklore, adding depth and richness to the game's world.
 - Designed locations, weapons, enemies and other elements in the game from a narrative perspective to create a more believable game world, contributing to the game’s overall atmosphere.
-- Collaborated with the game design and art team to ensure that all narrative elements are seamlessly integrated, creating a nuanced and detailed game world to give my players a more fulfilling and satisfying gameplay experience.
+- Collaborated with the game design and art team to ensure that all narrative elements are seamlessly integrated, creating a nuanced and detailed game world to give players a more fulfilling and satisfying gameplay experience.
 - Crafted scripts for game trailers to set the tone, build anticipation, showcase game features, and provide backstory and context.
 
 _Images are from the game's public promotional materials. All copyrights belong to their respective owners._

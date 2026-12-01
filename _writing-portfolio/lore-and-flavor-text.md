@@ -1,7 +1,7 @@
 ---
 cta_headline: "Need lore and flavor text for your world?"
 title: "Game Lore and Flavor Text Samples"
-excerpt: "Short and punchy lines for items' descriptions and flavor"
+excerpt: "Short and punchy lines for item descriptions and flavor text"
 description: "Lore and flavor text samples by Taisiia Smirnova: funny fantasy item descriptions, each under 250 characters. Examples on the page and the full PDF."
 date: 2023-03-05
 last_modified_at: 2026-11-17
@@ -11,7 +11,7 @@ header:
 order: 8
 ---
 
-These short and punchy [lore and flavor text samples](https://drive.google.com/file/d/1L1_qM04kM6Mt0LvGxq4M1dlUx9ltvlEZ/view?usp=sharing){:target="_blank"} show how I aim to make players feel more relaxed and connected to the game's world, all within 250 characters or less. Overall, the use of funny and concise lore and flavor texts in games can enhance the player's experience, making it more enjoyable and memorable. They also may be used in marketing materials where brevity and memorability are important.
+These short and punchy [lore and flavor text samples](https://drive.google.com/file/d/1L1_qM04kM6Mt0LvGxq4M1dlUx9ltvlEZ/view?usp=sharing){:target="_blank"} show how I aim to make players feel more relaxed and connected to the game's world, all in 250 characters or fewer. Overall, the use of funny and concise lore and flavor texts in games can enhance the player's experience, making it more enjoyable and memorable. They also may be used in marketing materials where brevity and memorability are important.
 
 ## Examples {#examples}
 

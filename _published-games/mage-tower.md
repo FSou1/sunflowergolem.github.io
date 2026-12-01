@@ -2,7 +2,7 @@
 title: "Mage Tower"
 redirect_from:
   - "/published-games/mage-tower/"
-tagline: "Mage Tower is my personal video game project in the visual novel genre. This one-shot game experience lets players dive deep into a psychological thriller in a dark fantasy setting and go through neat and fully charged adventure making tough morally complicated and meaningful decisions that have a big impact on the ending."
+tagline: "Mage Tower is my personal video game project in the visual novel genre. This one-shot game lets players dive into a psychological thriller in a dark fantasy setting, making tough, morally complicated decisions that shape the ending."
 excerpt: "A personal visual novel project in dark fantasy setting and psychological thriller genre on Unreal and Articy: Draft 3"
 description: "Mage Tower, a dark fantasy visual novel by Taisiia Smirnova, built in articy:draft 3 and Unreal, with moral choices, resource management and five endings."
 date: 2023-03-09
@@ -46,14 +46,10 @@ The decisions you make will have profound consequences, including the potential 
 
 However, player choices extend beyond stat distribution alone; they also encompass moral considerations. For example, at the very beginning, you find the disciples of the grand mage, teetering on the edge of death. Saving resources means accepting their fate, while alternative options involve either granting them mercy by ending their suffering or attempting to heal them. Yet, choosing to help them depletes your precious mana, which may prove insufficient for future challenges.
 
-Each decision carries significant weight, pushing you to examine your values and carefully manage resources throughout the game. These choices ultimately lead to one of the five distinct endings, with the entire gameplay experience spanning approximately 15-20 minutes.
+Each decision carries significant weight, pushing you to examine your values and carefully manage resources throughout the game. These choices ultimately lead to one of the five distinct endings, with the entire gameplay experience spanning approximately 15–20 minutes.
 
 ## Game development
 
 {% include video id="O2NasB3Dinc" provider="youtube" %}
 
-I made this game using Articy: Draft 3 engine for writing game logic, connections and all text, and then exporting the project to Unreal engine.
-
-I also used various tools and apps in my game development process.
-
-
+I made this game using Articy: Draft 3 for writing game logic, connections and all text, and then exporting the project to Unreal Engine.

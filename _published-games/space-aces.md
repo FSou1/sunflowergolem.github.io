@@ -18,7 +18,7 @@ sidebar:
   - title: "Story genre"
     text: "Space opera, mystery"
   - title: "Core mechanic"
-    text: "Space combat, massive online multiplayer (PvP and PvE)"
+    text: "Space combat, massively multiplayer online (PvP and PvE)"
   - title: "Platform"
     text: "PC (Steam)"
 ---

@@ -32,7 +32,7 @@ Game trailer:
 
 {% include video id="knNLMfDK89U" provider="youtube" %}
 
-Here is the gameplay video where you can see some of my characters and dialogues:
+Here is the gameplay video where you can see some of my characters and dialogue:
 
 {% include video id="phcZoPpN8LY" provider="youtube" %}
 
@@ -41,7 +41,7 @@ Here is the gameplay video where you can see some of my characters and dialogues
 - Created new characters and strengthened pre-existing ones, adding diversity and representation to the game, making it more relatable and accessible to a wider audience.
 - Built concise scenes that align with the game's core mechanics, improving its pacing and aiding players in achieving their objectives, fostering a deeper immersion.
 - Crafted narrative for game locations, providing an enjoyable and educational experience for players as they design and decorate homes with the guidance of the story.
-- Wrote the dialogues and other in-game texts while analyzing and incorporating the writing styles of other writers on the team into my work.
+- Wrote the dialogue and other in-game text while analyzing and incorporating the writing styles of other writers on the team into my work.
 - Wrote advertising scripts, supporting the game to gain more exposure and attract a larger audience.
 
 ![Design Masters promotional screenshot: a red-haired character holding a design book next to room designs, with the caption "Enjoy the story"](/assets/images/projects/design-masters-2.jpg){: loading="lazy"}

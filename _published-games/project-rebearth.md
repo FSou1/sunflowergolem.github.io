@@ -1,6 +1,6 @@
 ---
 title: "Project Rebearth"
-excerpt: "A massive online multiplayer game where everyone rebuilds society on a 1:1 replica of planet Earth, 1000 years after the apocalypse"
+excerpt: "A massively multiplayer online game where everyone rebuilds society on a 1:1 replica of planet Earth, 1000 years after the apocalypse"
 description: "Project Rebearth, an MMO city builder by Program Sam. Taisiia Smirnova wrote its artifact and event texts as a post-apocalyptic expedition journal."
 official_url: "https://store.steampowered.com/app/2871870/Project_Rebearth/"
 date: 2026-11-30
@@ -18,12 +18,12 @@ sidebar:
   - title: "Story genre"
     text: "Post-apocalypse, humor"
   - title: "Core mechanic"
-    text: "City building, massive online multiplayer"
+    text: "City building, massively multiplayer online"
   - title: "Platform"
     text: "PC (Steam)"
 ---
 
-[Project Rebearth](https://store.steampowered.com/app/2871870/Project_Rebearth/){:target="_blank"} is a massive online multiplayer game by indie developer and publisher **Program Sam**. Everyone plays on the same full-size, 1:1 replica of planet Earth.
+[Project Rebearth](https://store.steampowered.com/app/2871870/Project_Rebearth/){:target="_blank"} is a massively multiplayer online game by indie developer and publisher **Program Sam**. Everyone plays on the same full-size, 1:1 replica of planet Earth.
 
 The game is set a thousand years in the future. An unknown event wiped out civilization, and nothing on the surface remained. Now people are coming back up to rebuild. Players choose any spot on Earth for their settlement, from burning deserts to frozen polar regions, grow their town, trade with each other and send out expeditions to find ancient artifacts. Each artifact is a small puzzle piece of the lost history of the world.
 

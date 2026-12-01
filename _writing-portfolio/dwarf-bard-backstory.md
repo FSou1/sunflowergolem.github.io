@@ -1,7 +1,7 @@
 ---
 cta_headline: "Need character backstories for your game or campaign?"
 title: "D&D Character Backstory Sample: Spectral Melody"
-excerpt: "A backstory and an initiation of the hero's journey of a dwarf bard character for tabletop role-playing games such as DnD"
+excerpt: "The backstory and call to adventure of a dwarf bard character for tabletop role-playing games such as DnD"
 description: "D&D character backstory sample by Taisiia Smirnova: a dwarf bard's call to adventure, written as a hook for any tabletop RPG campaign. Excerpt and full PDF."
 date: 2023-12-24
 last_modified_at: 2026-11-17

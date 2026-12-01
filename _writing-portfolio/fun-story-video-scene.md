@@ -1,7 +1,7 @@
 ---
 cta_headline: "Need funny, punchy scenes for your game?"
 title: "Comedy Scene Script Sample: Something Big, Something Blue"
-excerpt: "A modern setting story scene for video formats with comedy with drama elements suitable for a female audience"
+excerpt: "A modern-day story scene for video formats, mixing comedy and drama, for a female audience"
 description: "Comedy scene script sample by Taisiia Smirnova: a bridal shower, six distinct voices and one outrageous gift. Light comedy with drama. Excerpt and full PDF."
 date: 2023-03-05
 last_modified_at: 2026-11-17
@@ -11,7 +11,7 @@ header:
 order: 11
 ---
 
-[Something big, something blue](https://drive.google.com/file/d/1aRQwfkTlqk_MX-KySEhCaDdYVo_dcaeq/view?usp=sharing){:target="_blank"} – a female-targeted modern setting writing sample with light comedy and drama elements. It shows my work with dialogue and distinct character tones.
+[Something Big, Something Blue](https://drive.google.com/file/d/1aRQwfkTlqk_MX-KySEhCaDdYVo_dcaeq/view?usp=sharing){:target="_blank"} – a female-targeted modern setting writing sample with light comedy and drama elements. It shows my work with dialogue and distinct character tones.
 
 When a co-worker shows up to Sarah’s bridal shower with a provocative gift, a timid bride-to-be along with her friends and future family members struggle to handle the situation while dealing with conflicting personalities.
 
