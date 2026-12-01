@@ -2,12 +2,12 @@
 cta_headline: "Need a story for your game?"
 title: "Game Barks Sample: Zombie Zest"
 excerpt: "Barks for characters in a zombie horror survival comedy game"
-description: "Game barks sample by Taisiia Smirnova: combat and mission barks for three distinct characters in a co-op zombie survival comedy game. Examples on the page and the full PDF."
+description: "Game barks sample by Taisiia Smirnova: combat and mission barks for three distinct characters in a co-op zombie survival comedy. Examples and full PDF."
 date: 2024-02-04
 last_modified_at: 2026-11-17
 header:
-  overlay_image: /assets/images/portfolio/Zombie Zest.jpg
-  teaser: /assets/images/portfolio/Zombie Zest.jpg
+  overlay_image: /assets/images/portfolio/zombie-zest.jpg
+  teaser: /assets/images/portfolio/zombie-zest.jpg
 order: 3
 ---
 

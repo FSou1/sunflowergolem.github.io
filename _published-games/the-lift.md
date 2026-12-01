@@ -3,7 +3,7 @@ title: "THE LIFT: Supernatural Handyman Simulator"
 redirect_from:
   - "/published-games/the-lift/"
 excerpt: "An eerie first-person immersive sim inspired by Soviet sci-fi and the SCP Foundation. Published by tinyBuild"
-description: "THE LIFT: Supernatural Handyman Simulator is an immersive sim published by tinyBuild. Taisiia Smirnova, narrative designer, created its plot structure, character arcs, lore and quests."
+description: "THE LIFT: Supernatural Handyman Simulator, an immersive sim published by tinyBuild. Narrative designer Taisiia Smirnova created its plot, lore and quests."
 official_url: "https://store.steampowered.com/app/3283240/"
 date: 2026-11-15
 last_modified_at: 2026-11-17

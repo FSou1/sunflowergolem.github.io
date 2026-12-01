@@ -2,7 +2,7 @@
 cta_headline: "Need lore and flavor text for your world?"
 title: "Game Lore and Flavor Text Samples"
 excerpt: "Short and punchy lines for items' descriptions and flavor"
-description: "Game lore and flavor text samples by Taisiia Smirnova: funny item descriptions for a fantasy game, each within 250 characters. Examples on the page and the full PDF."
+description: "Lore and flavor text samples by Taisiia Smirnova: funny fantasy item descriptions, each under 250 characters. Examples on the page and the full PDF."
 date: 2023-03-05
 last_modified_at: 2026-11-17
 header:

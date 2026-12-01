@@ -6,7 +6,7 @@ title: "Hire a Game Writer and Narrative Designer"
 service: true
 last_modified_at: 2026-11-17
 classes: wide
-description: "Work with Taisiia Smirnova, narrative designer and game writer (tinyBuild, Playgendary, Cynaps Arts): freelance writing for indie games on Fiverr, or full-time and long-term roles for studios."
+description: "Hire narrative designer and game writer Taisiia Smirnova (tinyBuild, Playgendary, Cynaps Arts): full-time and contract roles, or freelance work on Fiverr."
 ---
 
 {% assign f = site.data.fiverr %}

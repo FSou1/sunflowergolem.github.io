@@ -2,7 +2,7 @@
 cta_headline: "Need quests and branching missions for your game?"
 title: "Branching Quest Design Sample: The Curse of Thorns"
 excerpt: "A Diablo 4 style branching side mission sequence that emphasizes combat and exploration gameplay within dark fantasy setting"
-description: "Branching quest design sample by Taisiia Smirnova: a Diablo 4 style dark fantasy side mission with player choices, moral dilemmas and a mission map. Excerpt and full PDF."
+description: "Branching quest sample by Taisiia Smirnova: a Diablo IV-style dark fantasy side mission with choices, moral dilemmas and a mission map. Excerpt and PDF."
 date: 2023-12-24
 last_modified_at: 2026-11-17
 header:

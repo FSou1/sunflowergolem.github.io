@@ -5,7 +5,7 @@ redirect_from:
   - "/writing-portfolio/dragon fairytale/"
 tagline: "A classic fairytale lore piece for a fantasy world where dragons and magic really exist"
 excerpt: "A fairytale set in a high-fantasy world, showcasing lore and soft worldbuilding"
-description: "Fantasy fairytale and lore sample by Taisiia Smirnova: a clever halfling, a treasure map and a black dragon, showing character voice and soft worldbuilding. Excerpt and full PDF."
+description: "Fantasy fairytale sample by Taisiia Smirnova: a clever halfling, a treasure map and a black dragon, showing character voice and lore. Excerpt and full PDF."
 date: 2024-07-14
 last_modified_at: 2026-11-17
 header:

@@ -4,12 +4,12 @@ title: "RPG Mission Design Sample: Zephyr's Nebula"
 redirect_from:
   - "/writing-portfolio/spase-adventure-RPG-mission/"
 excerpt: "A space adventure RPG mission plot with focus on meaningful choices that influence gameplay"
-description: "RPG mission design sample by Taisiia Smirnova: a sci-fi rescue side quest with stealth, puzzles, space combat and choices that have consequences. Excerpt and full PDF."
+description: "RPG mission design sample by Taisiia Smirnova: a sci-fi rescue quest with stealth, puzzles, space combat and choices with consequences. Excerpt and PDF."
 date: 2023-12-24
 last_modified_at: 2026-11-17
 header:
-  overlay_image: /assets/images/portfolio/Space adventure rpg art.jpg
-  teaser: /assets/images/portfolio/Space adventure rpg art.jpg
+  overlay_image: /assets/images/portfolio/space-adventure-rpg.jpg
+  teaser: /assets/images/portfolio/space-adventure-rpg.jpg
 order: 4
 ---
 

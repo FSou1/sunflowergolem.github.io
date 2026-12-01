@@ -68,6 +68,11 @@
 {%- assign sd_publisher = page.sidebar | where: "title", "Publisher" | first -%}
 {%- assign sd_developer = page.sidebar | where: "title", "Developer" | first -%}
 {%- unless sd_developer -%}{%- assign sd_developer = page.sidebar | where: "title", "Studio" | first -%}{%- endunless -%}
+{%- assign sd_dev_pub = page.sidebar | where: "title", "Developer and publisher" | first -%}
+{%- if sd_dev_pub -%}
+  {%- unless sd_publisher -%}{%- assign sd_publisher = sd_dev_pub -%}{%- endunless -%}
+  {%- unless sd_developer -%}{%- assign sd_developer = sd_dev_pub -%}{%- endunless -%}
+{%- endif -%}
 {%- assign sd_platform = page.sidebar | where: "title", "Platform" | first -%}
 {%- assign sd_genre = page.sidebar | where: "title", "Story genre" | first -%}
 <script type="application/ld+json">

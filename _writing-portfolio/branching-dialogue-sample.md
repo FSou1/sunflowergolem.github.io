@@ -4,7 +4,7 @@ title: "Branching Dialogue Sample: Hearts in Conflict"
 redirect_from:
   - "/writing-portfolio/diamond shape dialogue sample/"
 excerpt: "This dialogue highlights characters' distinct voices, all crafted in the style of BG3's choice-driven NPC interactions"
-description: "Branching dialogue sample by Taisiia Smirnova: a diamond-shaped, choice-driven NPC conversation in the style of Baldur's Gate 3, with an example and the full PDF."
+description: "Branching dialogue sample by Taisiia Smirnova: a diamond-shaped, choice-driven NPC conversation in the style of Baldur's Gate 3. Example and full PDF."
 date: 2024-07-29
 last_modified_at: 2026-11-17
 tagline: "A classic short diamond-shaped dialogue, where a single conversation splits into multiple choices, each leading to distinct responses, before converging back to a unified conclusion. This structure allows for nuanced character interactions and player agency, while ensuring the narrative remains cohesive"

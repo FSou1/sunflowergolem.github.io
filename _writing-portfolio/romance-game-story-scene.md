@@ -2,7 +2,7 @@
 cta_headline: "Need romance scenes and dialogue for your game?"
 title: "Romance Game Scene Sample: The Lust for Loot"
 excerpt: "A hot romance game scene with short diamond shape choices and priority for animation economy and laconic texts"
-description: "Romance game scene sample by Taisiia Smirnova: a choice-based interactive story in a fantasy setting with short diamond-shape choices and concise text. Excerpt and full PDF."
+description: "Romance game scene sample by Taisiia Smirnova: a choice-based fantasy story with short diamond-shape choices and concise text. Excerpt and full PDF."
 date: 2023-03-05
 last_modified_at: 2026-11-17
 header:

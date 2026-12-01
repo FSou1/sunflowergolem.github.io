@@ -2,7 +2,7 @@
 cta_headline: "Need funny, punchy scenes for your game?"
 title: "Comedy Scene Script Sample: Something Big, Something Blue"
 excerpt: "A modern setting story scene for video formats with comedy with drama elements suitable for a female audience"
-description: "Comedy scene script sample by Taisiia Smirnova: a bridal shower, six distinct voices and one outrageous gift. Light comedy with drama in a modern setting. Excerpt and full PDF."
+description: "Comedy scene script sample by Taisiia Smirnova: a bridal shower, six distinct voices and one outrageous gift. Light comedy with drama. Excerpt and full PDF."
 date: 2023-03-05
 last_modified_at: 2026-11-17
 header:

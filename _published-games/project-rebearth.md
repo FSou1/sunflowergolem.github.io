@@ -1,7 +1,7 @@
 ---
 title: "Project Rebearth"
 excerpt: "A massive online multiplayer game where everyone rebuilds society on a 1:1 replica of planet Earth, 1000 years after the apocalypse"
-description: "Project Rebearth is a massive online multiplayer city builder by indie developer and publisher Program Sam. Taisiia Smirnova, game writer, wrote its artifact and event descriptions in the style of a post-apocalyptic expedition journal."
+description: "Project Rebearth, an MMO city builder by Program Sam. Taisiia Smirnova wrote its artifact and event texts as a post-apocalyptic expedition journal."
 official_url: "https://store.steampowered.com/app/2871870/Project_Rebearth/"
 date: 2026-11-30
 last_modified_at: 2026-11-30

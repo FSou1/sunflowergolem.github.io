@@ -1,7 +1,7 @@
 ---
 title: "Space Aces"
 excerpt: "A space MMO where you are one of many aces fighting for one of three factions"
-description: "Space Aces is a free-to-play space MMO by Ace Game Industries. Taisiia Smirnova, game writer and narrative designer, wrote three faction campaigns of 28 missions each, all mission dialogue, the characters, the setting and the item descriptions."
+description: "Space Aces, a free-to-play space MMO. Taisiia Smirnova wrote its three 28-mission faction campaigns, all mission dialogue, characters, setting and items."
 official_url: "https://steam.space-aces.com/"
 date: 2026-11-30
 last_modified_at: 2026-11-30

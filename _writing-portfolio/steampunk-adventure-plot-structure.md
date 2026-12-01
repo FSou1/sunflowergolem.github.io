@@ -4,7 +4,7 @@ title: "Game Story Outline Sample: Gears of Shadow"
 redirect_from:
   - "/writing-portfolio/steampunck-adventure-plot-structure/"
 excerpt: "A steampunk adventure game story outline and synopsis, employing such techniques as the three-act structure and the hero's journey for game plots"
-description: "Game story outline sample by Taisiia Smirnova: a steampunk adventure plotted as an outline, synopsis, three-act structure and hero's journey. Excerpt and full PDF."
+description: "Game story outline sample by Taisiia Smirnova: a steampunk adventure as outline, synopsis, three-act structure and hero's journey. Excerpt and full PDF."
 date: 2023-12-24
 last_modified_at: 2026-11-17
 header:
